@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-data-podcast. If you use this work in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai open data briefings: three short audio episodes with transcripts"
+abstract: >-
+  Three audio briefings of four to five minutes, each on one of Taza's open datasets about Dubai: the coast
+  since 1984 as satellites saw it, rental yield of apartments before and after the service charge, and how a
+  Makani number becomes a place on the map. With the full transcripts, a podcast feed and a page to listen on.
+  The voice is synthetic; the figures are those of the datasets, and the transcripts carry the corrections.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-data-podcast"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - open data
+  - podcast
+  - audio
+  - coastline
+  - rental yield
+  - Makani
+  - real estate
+  - transcript

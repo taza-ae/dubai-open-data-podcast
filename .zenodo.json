@@ -1,0 +1,67 @@
+{
+  "title": "Dubai open data briefings: three short audio episodes with transcripts",
+  "upload_type": "video",
+  "description": "<p>Three audio briefings of four to five minutes, each on one of Taza's open datasets about Dubai: the coast since 1984 as satellites saw it, rental yield of apartments before and after the service charge, and how a Makani number becomes a place on the map. With the full transcripts, a podcast feed and a page to listen on. The voice is synthetic; the figures are those of the datasets, and the transcripts carry the corrections.</p><p>The episodes rest on Landsat (USGS) and Sentinel-2 (Copernicus) pictures, on open data of the Dubai Land Department and on Dubai Municipality's Makani system, as named in each transcript. USGS, ESA, the European Commission, the Dubai Land Department and Dubai Municipality have not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "open data",
+    "podcast",
+    "audio",
+    "coastline",
+    "rental yield",
+    "Makani",
+    "real estate",
+    "transcript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.github.io/dubai-open-data-podcast/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-coastline",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-islands",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-service-charges-vs-rents",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/makani",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
