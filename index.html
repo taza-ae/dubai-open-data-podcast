@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Dubai Open Data Briefings by Taza</title>
+  <meta name="description" content="Short factual audio briefings on Dubai coastline change (1984-2026), gross-to-net apartment rental yields, and offline Makani addressing by Taza.">
+  <link rel="alternate" type="application/rss+xml" title="Dubai Open Data Briefings RSS" href="https://taza-ae.github.io/dubai-open-data-podcast/feed.xml">
+  <style>
+    :root {
+      --bg-light: #f8f9fb;
+      --bg-dark: #101419;
+      --card-light: #ffffff;
+      --card-dark: #182028;
+      --text-light: #141c24;
+      --text-dark: #e8edf2;
+      --muted-light: #4f5d6b;
+      --muted-dark: #9aa7b4;
+      --border-light: #d9e1e8;
+      --border-dark: #2a3644;
+      --accent-light: #0b5cab;
+      --accent-dark: #63b3ff;
+
+      --bg: var(--bg-light);
+      --card: var(--card-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --card: var(--card-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --card: light-dark(var(--card-light), var(--card-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-inline-size: 54rem;
+      margin-inline: auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(120px, 180px) 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-block-end: 2rem;
+    }
+    @media (max-width: 600px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+    .hero img {
+      inline-size: 100%;
+      max-inline-size: 180px;
+      block-size: auto;
+      border-radius: 10px;
+      display: block;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; }
+    p { margin: 0 0 0.75rem; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-block-start: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #0a1017; }
+    }
+    .episodes {
+      display: grid;
+      gap: 1.25rem;
+    }
+    article.episode {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-block-end: 0.35rem;
+    }
+    article.episode h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+    audio {
+      inline-size: 100%;
+      margin-block: 0.75rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-block-start: 2.5rem;
+      padding-block-start: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <img src="cover-3000x3000.jpg" alt="Dubai Open Data Briefings podcast cover" width="180" height="180">
+      <div>
+        <h1>Dubai Open Data Briefings</h1>
+        <p class="muted">Short, source-cited audio briefings by <strong>Taza</strong> on Dubai's artificial coastline (1984–2026), gross-to-net apartment rental yields across 659 buildings, and offline Makani entrance geocoding.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="feed.xml">Subscribe via RSS (feed.xml)</a>
+          <a class="btn" href="https://taza.ae/open-data/">Explore 50 Open Datasets at taza.ae</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="episodes" aria-label="Episodes">
+      <article class="episode">
+        <div class="meta">Episode 1 · 04:02 · 25 Dec 2026</div>
+        <h2>Dubai's 42-Year Artificial Coastline from Space (1984–2026)</h2>
+        <p>1,209 public Landsat and Sentinel-2 scenes measure 67.97 km² of net dry land added on 10 m Sentinel-2 (80.03 km² on 30 m Landsat) across 16 reclaimed zones and 200 offshore pieces ≥ 1 ha.</p>
+        <audio controls preload="metadata" src="audio/ep01-dubai-coastline-1984-2026.mp3"></audio>
+        <div class="links">
+          <a href="audio/ep01-dubai-coastline-1984-2026.mp3" download>Download MP3</a>
+          <a href="scripts/ep01-dubai-coastline-1984-2026.md">Transcript / Show Notes</a>
+          <a href="https://taza.ae/open-data/dubai-coastline/">Dataset Page</a>
+          <a href="https://taza.ae/research/how-dubai-built-its-coast/">Research Report</a>
+        </div>
+      </article>
+
+      <article class="episode">
+        <div class="meta">Episode 2 · 04:46 · 25 Dec 2026</div>
+        <h2>Gross vs Net Rental Yields Across 659 Dubai Apartment Buildings</h2>
+        <p>Matching 15,327 registered DLD apartment sales and 59,819 Ejari leases shows building service charges pull citywide yield from 7.05% gross to 5.85% net (−1.20 pp, or 16.4% of gross rent).</p>
+        <audio controls preload="metadata" src="audio/ep02-dubai-net-rental-yields.mp3"></audio>
+        <div class="links">
+          <a href="audio/ep02-dubai-net-rental-yields.mp3" download>Download MP3</a>
+          <a href="scripts/ep02-dubai-net-rental-yields.md">Transcript / Show Notes</a>
+          <a href="https://taza.ae/research/dubai-net-yields-2026/">Full Yields Study</a>
+          <a href="https://taza.ae/research/dubai-service-charges-against-rents/">Service Charges vs Rents</a>
+        </div>
+      </article>
+
+      <article class="episode">
+        <div class="meta">Episode 3 · 04:42 · 25 Dec 2026</div>
+        <h2>How Dubai's 10-Digit Makani Addresses Work Offline (and the Hatta 100 km Edge Case)</h2>
+        <p>Dubai Municipality's 10-digit blue entrance codes are shortened UTM Zone 40R MGRS coordinates, decodable offline within 1.26 m across 1,761 verified entrances—including the Hatta CN/DN 100 km overlap.</p>
+        <audio controls preload="metadata" src="audio/ep03-dubai-makani-offline-hatta.mp3"></audio>
+        <div class="links">
+          <a href="audio/ep03-dubai-makani-offline-hatta.mp3" download>Download MP3</a>
+          <a href="scripts/ep03-dubai-makani-offline-hatta.md">Transcript / Show Notes</a>
+          <a href="https://github.com/taza-ae/makani">Open MIT Package</a>
+          <a href="https://taza.ae/open-data/">Taza Open Data</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>Published by <a href="https://taza.ae/">Taza</a> (<a href="mailto:info@taza.ae">info@taza.ae</a>). Data &amp; audio notes under CC BY 4.0; code under MIT. Canonical RSS feed: <a href="https://taza-ae.github.io/dubai-open-data-podcast/feed.xml">https://taza-ae.github.io/dubai-open-data-podcast/feed.xml</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

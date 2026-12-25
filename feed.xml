@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Dubai Open Data Briefings by Taza</title>
+    <link>https://taza.ae/open-data/</link>
+    <atom:link href="https://taza-ae.github.io/dubai-open-data-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <language>en-us</language>
+    <copyright>&#xA9; 2026 Taza. Open data under CC BY 4.0 and code under MIT.</copyright>
+    <managingEditor>info@taza.ae (Taza)</managingEditor>
+    <webMaster>info@taza.ae (Taza)</webMaster>
+    <lastBuildDate>Fri, 25 Dec 2026 11:30:00 +0400</lastBuildDate>
+    <author>Taza</author>
+    <itunes:author>Taza</itunes:author>
+    <itunes:subtitle>Concise, source-cited audio briefings on Dubai coastline change, rental yields, and civic open data.</itunes:subtitle>
+    <itunes:summary>Three-minute factual audio briefings unpacking open public datasets on Dubai's artificial coastline (1984–2026), gross-to-net apartment rental yields across 659 buildings, and offline Makani entrance geocoding. Every episode cites reproducible CSV, GeoJSON, and MIT code published at https://taza.ae/open-data/.</itunes:summary>
+    <description>Three-minute factual audio briefings unpacking open public datasets on Dubai's artificial coastline (1984–2026), gross-to-net apartment rental yields across 659 buildings, and offline Makani entrance geocoding. Full open tables, maps, and source repositories at https://taza.ae/open-data/ and https://taza.ae/.</description>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Taza</itunes:name>
+      <itunes:email>info@taza.ae</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <itunes:category text="Science">
+      <itunes:category text="Earth Sciences" />
+    </itunes:category>
+    <itunes:image href="https://taza-ae.github.io/dubai-open-data-podcast/cover-3000x3000.jpg" />
+    <image>
+      <url>https://taza-ae.github.io/dubai-open-data-podcast/cover-3000x3000.jpg</url>
+      <title>Dubai Open Data Briefings by Taza</title>
+      <link>https://taza.ae/open-data/</link>
+    </image>
+    <podcast:locked>no</podcast:locked>
+
+    <item>
+      <title>Ep. 1: Dubai's 42-Year Artificial Coastline from Space (1984–2026)</title>
+      <link>https://taza.ae/open-data/dubai-coastline/</link>
+      <guid isPermaLink="false">taza-briefing-001-dubai-coastline-1984-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0400</pubDate>
+      <author>info@taza.ae (Taza)</author>
+      <itunes:author>Taza</itunes:author>
+      <itunes:duration>04:02</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[Forty-two years of Landsat and Sentinel-2 satellite imagery (1,209 scenes) reveal 68 km² of net dry land added on 10 m Sentinel-2 (80 km² on 30 m Landsat) across 16 reclaimed zones and 200 offshore pieces >= 1 ha. Open GeoJSON & CSV tables (CC BY 4.0): https://taza.ae/open-data/dubai-coastline/ · https://taza.ae/open-data/dubai-islands/ · https://taza.ae/research/how-dubai-built-its-coast/]]></description>
+      <content:encoded><![CDATA[<p>Forty-two years of orbital observation (1,209 public USGS Landsat and Copernicus Sentinel-2 scenes, 1984–2026) measure how Dubai expanded into the Arabian Gulf.</p><ul><li><strong>Net dry land added (1984–2026):</strong> 67.97 km² on 10 m Sentinel-2 vs. 80.03 km² on 30 m Landsat (difference driven by narrow canals, marinas, and breakwaters).</li><li><strong>16 mapped reclaimed areas &amp; 200 offshore pieces ≥ 1 ha:</strong> Palm Jebel Ali (16.67 km²), Dubai Islands (15.22 km²), Palm Jumeirah (7.79 km² dry ground in a 19.3 km² footprint), The World (6.87 km² across 207 islets), Jebel Ali Port (+4.41 km²), Port Rashid &amp; Maritime City (+2.71 km²), and Naïa Island (under reclamation in 2026).</li></ul><p>Explore the open GeoJSON shorelines, CSV tables, and methodology (CC BY 4.0): <a href="https://taza.ae/open-data/dubai-coastline/">Dubai Coastline (1984–2026)</a> · <a href="https://taza.ae/open-data/dubai-islands/">Dubai Reclaimed Islands</a> · <a href="https://taza.ae/research/how-dubai-built-its-coast/">How Dubai Built Its Coast</a> (DOIs: 10.5281/zenodo.25318874 &amp; 10.5281/zenodo.25319046).</p>]]></content:encoded>
+      <enclosure url="https://taza-ae.github.io/dubai-open-data-podcast/audio/ep01-dubai-coastline-1984-2026.mp3" length="1450080" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2: Gross vs Net Rental Yields Across 659 Dubai Apartment Buildings</title>
+      <link>https://taza.ae/research/dubai-net-yields-2026/</link>
+      <guid isPermaLink="false">taza-briefing-002-dubai-net-rental-yields</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0400</pubDate>
+      <author>info@taza.ae (Taza)</author>
+      <itunes:author>Taza</itunes:author>
+      <itunes:duration>04:46</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[Matching 15,327 DLD sales and 59,819 Ejari leases across 659 Dubai apartment buildings shows building service charges pull citywide yield from 7.05% gross to 5.85% net (−1.20 pp, or 16.4% of gross rent). Open data & methodology (CC BY 4.0): https://taza.ae/research/dubai-net-yields-2026/ · https://taza.ae/research/dubai-service-charges-against-rents/]]></description>
+      <content:encoded><![CDATA[<p>Same-building matching of 15,327 registered Dubai Land Department (DLD) apartment sales and 59,819 Ejari rental contracts across 659 residential buildings and 26 communities (Dec 2025 – Nov 2026).</p><ul><li><strong>Citywide benchmark:</strong> 7.05% gross yield drops to 5.85% net after DLD Mollak service charges (−1.20 pp drag; 16.4% of gross rent; median service charge 17.55 AED/sq ft).</li><li><strong>Area range:</strong> From 7.01% net in Dubai Silicon Oasis to 3.92% net on Palm Jumeirah (where service charges absorb 20.9% of gross rent). Only 87 of 659 buildings remain ≥ 7% net (vs. 375 gross).</li><li><strong>Cost stickiness (2025–2026):</strong> Across 652 matched buildings, new rents eased −6.3% while service charges rose +5.3% (85.9% saw service charges outpace rents).</li></ul><p>Read the full study and download open CSV tables (CC BY 4.0): <a href="https://taza.ae/research/dubai-net-yields-2026/">Dubai Net Rental Yields 2026</a> · <a href="https://taza.ae/research/dubai-service-charges-against-rents/">Service Charges vs. Rents</a> · <a href="https://taza.ae/open-data/">All 50 Open Datasets</a> (DOIs: 10.5281/zenodo.25164676 &amp; 10.5281/zenodo.25319439).</p>]]></content:encoded>
+      <enclosure url="https://taza-ae.github.io/dubai-open-data-podcast/audio/ep02-dubai-net-rental-yields.mp3" length="1713168" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3: How Dubai's 10-Digit Makani Addresses Work Offline (and the Hatta 100 km Edge Case)</title>
+      <link>https://taza.ae/open-data/</link>
+      <guid isPermaLink="false">taza-briefing-003-dubai-makani-offline-hatta</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0400</pubDate>
+      <author>info@taza.ae (Taza)</author>
+      <itunes:author>Taza</itunes:author>
+      <itunes:duration>04:42</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[Dubai's 10-digit Makani building entrance codes are shortened UTM Zone 40R MGRS coordinates—decodable offline within 1.26 m across 1,761 verified entrances, except where Hatta's square DN overlaps mainland Dubai's CN 100 km apart. Open MIT library & datasets: https://taza.ae/open-data/ · https://github.com/taza-ae/makani]]></description>
+      <content:encoded><![CDATA[<p>How Dubai Municipality's ten-digit blue entrance plates encode 1-meter MGRS coordinates inside UTM Zone 40R—and how to convert them offline in Python, JavaScript, and QGIS.</p><ul><li><strong>Six 100-km grid candidates:</strong> Dropping the MGRS square letters (BN/CN/DN, BP/CP/DP) creates six candidate points resolved via lightweight mainland Dubai (11-vertex) and Hatta (5-vertex) hulls.</li><li><strong>The Hatta 100-km edge case:</strong> Square DN (Hatta) sits 100 km east of square CN (Al Layan / Saih Shuaib), so codes like <code>11054 43089</code> validly fall inside both regions (flagged <code>ambiguous: true</code>).</li><li><strong>Verified accuracy:</strong> Nearest-meter rounding (rather than MGRS floor truncation) matched 1,761 registered entrances within 1.26 m using zero-dependency 3rd-order Krüger WGS 84 Transverse Mercator math.</li></ul><p>Explore the MIT package and 50 open Dubai datasets: <a href="https://taza.ae/open-data/">Taza Open Data Hub</a> · <a href="https://github.com/taza-ae/makani">makani (JS/Python)</a> · <a href="https://taza.ae/">Taza Dubai Map</a> (DOI: 10.5281/zenodo.25319464).</p>]]></content:encoded>
+      <enclosure url="https://taza-ae.github.io/dubai-open-data-podcast/audio/ep03-dubai-makani-offline-hatta.mp3" length="1690416" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
